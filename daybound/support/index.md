@@ -100,6 +100,18 @@ Daybound is one purchase for iPhone, iPad and Mac. The Mac version keeps
 your days-left in the menu bar, and has keyboard shortcuts for the four
 screens (⌘1 to ⌘4) and for adding a trip (⌘T).
 
+## What Daybound Pro includes
+
+![The Daybound Pro screen, showing the yearly plan with a 7-day free trial and the one-time lifetime option](pro-screen.jpg)
+
+Daybound Pro adds unlimited rule packs, family profiles, PDF and CSV export
+with the full audit trail, limit alerts at 30, 7 and 3 days, and the trip
+planner. It is offered as a yearly subscription with a 7-day free trial, or
+as a single one-time purchase. One purchase covers iPhone, iPad and Mac.
+
+Everything that was free stays free, and your records are never locked.
+
+
 ---
 
 ## Still stuck?
